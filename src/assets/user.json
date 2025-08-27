@@ -1,0 +1,14 @@
+[
+  {
+    "email": "student01@example.com",
+    "password": "123456",
+    "fullname": "สมชาย ใจดี",
+    "role": "นิสิต"
+  },
+  {
+    "email": "teacher01@example.com",
+    "password": "abcdef",
+    "fullname": "ดร. วิชัย วิริยะ",
+    "role": "อาจารย์"
+  }
+]

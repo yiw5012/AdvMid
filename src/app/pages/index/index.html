@@ -1,0 +1,20 @@
+<app-header [showlogo]="true"></app-header>
+<div class="page-wrapper" style="display: flex; flex-direction: column; justify-content: center; align-items: center;">
+    <img src="/assets/Images/products-coffee.png" alt="" />
+
+    <h2> ประเภทเมนูกาแฟ</h2>
+    <div style="display: flex; flex-direction: row;">
+        <div style="display: flex; flex-direction: row;margin: 50px;align-items: center; justify-content: center;"
+            *ngFor="let type of uniqueTypesWithIcons">
+
+            <button (click)="types(type[1].typeno)" matButton class="button"
+                style="width: 150px; height: 70px; display: flex; align-items: center; justify-content: center; gap: 10px;">
+                <img [src]="'assets/Images/' + type[1].Image" width="30" alt="">
+            </button>
+            <span class="span">เมนู{{ type[0] }}</span>
+
+
+
+        </div>
+
+    </div>

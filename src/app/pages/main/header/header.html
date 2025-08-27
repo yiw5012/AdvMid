@@ -1,0 +1,13 @@
+<div class="backgroud-image">
+</div>
+
+<mat-toolbar style=" margin-top: 100px;" class="logo" *ngIf="showlogo">
+    <img src="/assets/Images/logo.png" alt="">
+    <p *ngIf="user" style="font-size: 35px;">Café Amazon @ CS-MSU
+        {{user.fullname}}(ผู้จัดการ)</p>
+    <span class="example-spacer"></span>
+    <button (click)="logout()" mat-button class="logout-button">
+        ออกจากระบบ
+    </button>
+
+</mat-toolbar>

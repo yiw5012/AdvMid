@@ -3,8 +3,12 @@
 {
   "compileOnSave": false,
   "compilerOptions": {
+      "resolveJsonModule": true,
+    "esModuleInterop": true,
+
     "strict": true,
     "noImplicitOverride": true,
+
     "noPropertyAccessFromIndexSignature": true,
     "noImplicitReturns": true,
     "noFallthroughCasesInSwitch": true,

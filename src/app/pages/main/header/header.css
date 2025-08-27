@@ -1,0 +1,30 @@
+mat-toolbar {
+  padding: 0;
+  margin: 0;
+  height: auto;
+  min-height: 0; /* ป้องกันค่า default ของ Angular Material */
+  background: none; /* ลบสีพื้นหลังถ้าไม่ต้องการ */
+}
+.logo{
+  position: relative;
+ 
+}
+.backgroud-image{
+ position: absolute;
+ height: 380px;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-image: url('/assets/Images/header_back.png');
+  background-size: cover;
+  background-position: center;
+   /* ปรับความโปร่งใสตามต้องการ */
+  z-index: 0;
+}
+.logout-button {
+  color: white;
+  background-color: #ff4d4d;
+  border-radius: 4px;
+  padding: 6px 12px;
+}
+.example-spacer {
+  flex: .8 0.8 auto;
+}

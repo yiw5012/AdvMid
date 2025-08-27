@@ -1,0 +1,33 @@
+<div style="display: flex; justify-content: center; align-items: center; ">
+    <mat-card>
+        <mat-card-header style="display: flex; flex-direction: column; justify-content: center; align-items: center;">
+            <img mat-card-images style="margin-bottom: 25px;" src="/assets/Images/logo.png" alt="">
+            <h1>ระบบพนักงาน</h1>
+
+        </mat-card-header>
+        <mat-card-content>
+            <div style="display: flex; flex-direction: column
+           ; gap: 35px;">
+                <div>
+                    <mat-form-field appearance="outline">
+                        <mat-label>Email</mat-label>
+                        <input [(ngModel)]="email" matInput placeholder="Placeholder">
+                    </mat-form-field>
+                </div>
+                <div>
+                    <mat-form-field appearance="outline">
+                        <mat-label>Password</mat-label>
+                        <input [(ngModel)]="password" matInput placeholder="Placeholder">
+                    </mat-form-field>
+                </div>
+
+            </div>
+        </mat-card-content>
+
+        <mat-card-actions>
+
+            <button (click)="checklogin()" matButton="elevated">เข้าสู่ระบบ</button>
+
+        </mat-card-actions>
+    </mat-card>
+</div>

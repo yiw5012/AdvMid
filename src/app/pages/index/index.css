@@ -1,0 +1,16 @@
+.page-wrapper {
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+.button{
+    position: relative;
+    justify-content: flex-start;
+    padding-left: 10px;
+
+}
+.span{
+
+    position: absolute;
+    padding-left: 100px;
+}

@@ -1,0 +1,23 @@
+mat-card{
+    height: 500px;
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(0.1px);
+      background: rgba(255, 255, 255, 0.2); /* โปร่งใส */
+
+}
+:host {
+  position: absolute;
+  top: 20vh;                  /* ลอยขึ้นมาจากด้านบน 30% ของหน้าจอ */
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;                /* ให้อยู่เหนือ header และ main */
+}
+mat-form-field{
+    width: 250px;
+    height: 50px;
+    
+}
+

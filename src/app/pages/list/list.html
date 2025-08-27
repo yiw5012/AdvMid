@@ -1,0 +1,30 @@
+<app-header [showlogo]="true"></app-header>
+<div class="page-wrapper">
+    <div style="display: flex; flex-direction: row; justify-content: center ; align-items: center;">
+        <button matButton (click)="goback()">ย้อนกลับ /</button>
+        <h2>เมนู{{ menuTitle }}</h2>
+    </div>
+
+    <div *ngFor="let coffee of getCoffeeByType(typeno)"
+        style="display: flex; flex-direction: column; justify-content: center; align-items: center;">
+        <div
+            style=" margin-bottom: 50px; height: 500px; width: 500px; display: flex; flex-direction: row; justify-content: center; align-items: center;">
+            <img [src]="'assets/Images/' + coffee.Image" alt="{{ coffee.ProductName }}" width="300" />
+            <div style="display: flex; flex-direction: column; ">
+                <h3 style="
+                    font-size: 30px;">{{ coffee.ProductName }} </h3>
+                <p style="font-size: 20px;" class="text">{{ coffee.Description }}</p>
+                <br>
+                <div style="display: flex; justify-content: end; align-items: center;">
+                    <button style="background-color: rgb(221, 132, 16);" mat-icon-button color="primary"
+                        aria-label="สั่งซื้อ">
+                        <mat-icon style="font-size: 30px;">shopping_cart</mat-icon>
+                    </button>
+
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
